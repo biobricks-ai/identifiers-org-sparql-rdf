@@ -1,0 +1,3 @@
+[submodule ".bb/dependencies/identifiers-org-registry-data"]
+	path = .bb/dependencies/identifiers-org-registry-data
+	url = https://github.com/biobricks-ai/identifiers-org-registry-data.git

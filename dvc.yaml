@@ -1,0 +1,9 @@
+stages:
+  fetch:
+    cmd: python stages/fetch.py
+    deps:
+      - stages/fetch.py
+    outs:
+      - brick/identifiers-org-official.nt
+      - health/source-coverage.json
+      - health/build-status.json

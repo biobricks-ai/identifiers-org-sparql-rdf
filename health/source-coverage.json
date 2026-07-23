@@ -1,0 +1,9 @@
+{
+  "parser_valid": true,
+  "schema_version": 1,
+  "scope": "Official registry semantic projection; not upstream accession populations.",
+  "snapshot_sha256": "a3ce77682420bee48ca1e540ded55074eb044582a7d39ee355c94cc00a5ed1ad",
+  "source": "https://sparql.api.identifiers.org/sparql",
+  "source_license": "CC BY 4.0",
+  "triples": 30792
+}

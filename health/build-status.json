@@ -1,0 +1,12 @@
+{
+  "graph_integration": true,
+  "license": "CC BY 4.0",
+  "ontology_health": {
+    "score": 100,
+    "status": "passed"
+  },
+  "schema_version": 1,
+  "status": "validated-local-build",
+  "tests": "passed",
+  "triples": 30792
+}
